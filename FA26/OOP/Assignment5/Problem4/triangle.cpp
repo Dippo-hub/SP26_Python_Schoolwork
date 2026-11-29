@@ -7,7 +7,7 @@ double Triangle::getArea() const {
     double s = getPerimeter()/2;
     return sqrt(s*(s-s1)*(s-s2)*(s-s3));
 }
-void Triangle::display() const { cout << setprecision(2) << "Sides: " << s1 << " " << s2 << " " << s3 << " Perimeter: " << getPerimeter() << " Area: " << getArea() << endl;}
+void Triangle::display() const { cout << setprecision(4) << "Sides: " << s1 << " " << s2 << " " << s3 << " Perimeter: " << getPerimeter() << " Area: " << getArea() << endl;}
 bool Triangle::operator<(const Triangle& other) const { return getArea() < other.getArea(); }
 bool Triangle::operator>=(const Triangle& other) const { return getArea() >= other.getArea(); }
 bool Triangle::operator!=(const Triangle& other) const { return getArea() != other.getArea(); }
